@@ -18,9 +18,9 @@ Contact person: [@qcolombet](https://github.com/qcolombet)
 Issue: [TBD](https://github.com/pytorch/glow/)
 
 
-### ONNX-IFI integration
+### ONNXIFI integration
 
-Glow integrates into PyTorch using the [ONNX-IFI](https://github.com/onnx/onnx/blob/master/docs/ONNXIFI.md) interface. This interface offloads the compute graph from PyTorch onto Glow. This top-level task tracks the work to fully implement the ONNX-IFI specification and to qualify the compiler using the ONNX-IFI test suite. 
+Glow integrates into PyTorch using the [ONNXIFI](https://github.com/onnx/onnx/blob/master/docs/ONNXIFI.md) interface. This interface offloads the compute graph from PyTorch onto Glow. This top-level task tracks the work to fully implement the ONNXIFI specification and to qualify the compiler using the ONNXIFI test suite. 
  
 Contact person: [@rdzhabarov](https://github.com/rdzhabarov)
 Issue: [TBD](https://github.com/pytorch/glow/)
