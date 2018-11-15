@@ -4,7 +4,7 @@ This page tracks the ongoing development of Glow. It documents the goals for upc
 
 ### Load additional quantized neural networks
 
-Quantization is the process of converting neural networks that are programmed using 32-bit floating point operations to using 8-bit integer arithmetic. Glow can load quantized models in ONNX and Caffe2 format. It can also quantize existing floating point networks using [Profile Guided Quantization](https://github.com/pytorch/glow/blob/master/docs/Quantization.md). The goal of this top-level task is to extend the loader support to additional quantized ONNX operators. 
+Quantization is the process of converting neural networks that are programmed using 32-bit floating point operations to using 8-bit integer arithmetic. Glow can quantize existing floating point networks using [Profile Guided Quantization](https://github.com/pytorch/glow/blob/master/docs/Quantization.md) and then run the quantized model for inference. Glow starts to support loading quantized Caffe2/ONNX models directly. The goal of this top-level task is to extend the loader support to additional quantized Caffe2 operators (https://github.com/pytorch/pytorch/tree/master/caffe2/quantization/server) and ONNX operators. 
 
 Contact person: [@beicy](https://github.com/beicy)
 Issue: [TBD](https://github.com/pytorch/glow/)
