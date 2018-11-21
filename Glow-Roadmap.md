@@ -23,4 +23,4 @@ Issue: [Glow Runtime](https://github.com/pytorch/glow/issues/2045)
 Glow integrates into PyTorch using the [ONNXIFI](https://github.com/onnx/onnx/blob/master/docs/ONNXIFI.md) interface. This interface offloads the compute graph from PyTorch onto Glow. This top-level task tracks the work to fully implement the ONNXIFI specification and to qualify the compiler using the ONNXIFI test suite. 
  
 Contact person: [@rdzhabarov](https://github.com/rdzhabarov)
-Issue: [TBD](https://github.com/pytorch/glow/)
+Issue: [ONNXIFI support](https://github.com/pytorch/glow/issues/2069)
