@@ -14,7 +14,7 @@ Issue: [Support directly loading a quantized model](https://github.com/pytorch/g
 
 Glow is designed as a compiler and execution engine for neural network hardware accelerators. The current implementation of the execution engine is very basic and exposes a simple single-device synchronous run method. The goal for this top-level task is to rewrite the execution engine and implement an asynchronous execution mechanism that can be extended to support execution of code on multiple acceleration units concurrently. The execution engine will need to manage the state of multiple cards, queue requests and manage the complex state of buffers on the host and the device. 
 
-Contact person: [@qcolombet](https://github.com/qcolombet)
+Contact person: [@gcatron](https://github.com/qcolombet)
 Issue: [Glow Runtime](https://github.com/pytorch/glow/issues/2045)
 
 
