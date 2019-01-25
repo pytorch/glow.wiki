@@ -1,3 +1,4 @@
+[Tree Hash: 240a78](https://github.com/pytorch/glow/tree/240a78df4d7ee001692b1fe0b25cf62d5ead3ddf)
 ### Backend API Change:
 We are currently working on the new Glow execution runtime that will allow us to perform data-flow execution and utilize multiple accelerators in parallel. As a part of the continuing effort on the new Glow Runtime Issue [#2045](https://github.com/pytorch/glow/issues/2045) we are working on the ability to extract the constant collection phase from the compilation process : Issue [#2254](https://github.com/pytorch/glow/issues/2254), and PR #[#2246](https://github.com/pytorch/glow/pull/2246). The current plan is to introduce a new method to the Backend interface and refactor some of the APIs. This is an ongoing design please join the discussion on [#2045](https://github.com/pytorch/glow/issues/2045).
 
