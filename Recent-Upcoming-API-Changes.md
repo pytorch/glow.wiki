@@ -1,3 +1,3 @@
-The goal of this page is to call out any new or upcoming API changes. Any noted change should link to an Issue/PR or have a short discussion of impact/mitigation.
+The goal of this page is to call out any new or upcoming API changes. Below is a list of update posts, each linking to a separate page with more information about that change or set of changes.
 
 [January 25 Update - Backend API and CompiledFunction Changes](https://github.com/pytorch/glow/wiki/January-25-Update.-Backend-API-and-CompiledFunction-Changes)
