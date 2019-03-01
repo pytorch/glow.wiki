@@ -1,8 +1,8 @@
 API changes Week of 2/25
 
-### LLVM Backend Change
+### CPU Backend:
 
-TODO @opti-mix
+We have re-factored the CPU backend and moved the re-usable parts of it into a dedicated library called LLVMIRCodeGen (#2461). This library defines types LLVMBackend, LLVMCompiledFunction and LLVMIRGen that can be used to quickly create new LLVM IR based backends. Such backends just need to derived from those new classes and define how to handle custom backend-specific instructions. All the common functionality can be delegated to the LLVMIRCodeGen library. The CPU backend is re-factored to use this new library. The APIs of the CPU backend have not changed, but its implementation was significantly changed. If your backend is based on the CPU backend you may want to check if this re-factoring has broken any functionality on your side.
 
 ### Backends:
 
