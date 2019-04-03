@@ -14,7 +14,7 @@ Issue: [Support directly loading a quantized model](https://github.com/pytorch/g
 
 Glow is designed as a compiler and execution engine for neural network hardware accelerators. The current implementation of the execution engine is very basic and exposes a simple single-device synchronous run method. The goal for this top-level task is to rewrite the execution engine and implement an asynchronous execution mechanism that can be extended to support execution of code on multiple acceleration units concurrently. The execution engine will need to manage the state of multiple cards, queue requests and manage the complex state of buffers on the host and the device. 
 
-Contact person: [@gcatron](https://github.com/qcolombet)
+Contact person: [@gcatron](https://github.com/nickgg)
 Issue: [Glow Runtime](https://github.com/pytorch/glow/issues/2045)
 
 
@@ -24,3 +24,11 @@ Glow integrates into PyTorch using the [ONNXIFI](https://github.com/onnx/onnx/bl
  
 Contact person: [@rdzhabarov](https://github.com/rdzhabarov)
 Issue: [ONNXIFI support](https://github.com/pytorch/glow/issues/2069)
+
+
+### Improved support for Training accelerators
+
+Glow is designed to support both Inference and Training accelerators. The focus of the initial bringup effort was the support of Inference accelerators. In the next development iterations we'll focus on improving the support and productizing training accelerators. This work will include adding additional gradient operators, improving the gradient check test coverage and enabling asynchronous communication patterns in the runtime.
+
+Contact person: [@rdzhabarov](https://github.com/SplitInfinity)
+ Issue: 
